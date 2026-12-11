@@ -1,12 +1,9 @@
 {
- "versao": "1.0.9",
- "build": 10,
+ "versao": "1.0.0",
+ "build": 11,
  "novidades": [
-  "Entrar com a conta Google: listas e cantos adicionados em todos os aparelhos",
-  "Equipes: compartilhe listas com quem canta com você",
-  "Listas e seções vão como arquivo .aleluia, que abre direto no app",
-  "Tutorial que mostra o que cada opção faz",
-  "Voltar fecha a parte aberta do índice",
-  "Mais segurança nos links das vídeo-aulas e no login"
+  "Primeira versão oficial do Aleluia!",
+  "Novo endereço do site: partitura-arquipf.github.io",
+  "Funciona também em Chromebooks"
  ]
 }

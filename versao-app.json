@@ -1,9 +1,8 @@
 {
- "versao": "1.0.0",
- "build": 11,
+ "versao": "1.0.1",
+ "build": 12,
  "novidades": [
-  "Primeira versão oficial do Aleluia!",
-  "Novo endereço do site: partitura-arquipf.github.io",
-  "Funciona também em Chromebooks"
+  "Estatísticas anônimas de uso para melhorar o app (dá para desligar em Configurações → Privacidade)",
+  "O Reportar problema guarda uma cópia para acompanhar a correção"
  ]
 }
